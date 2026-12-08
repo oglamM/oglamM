@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.png" alt="Maximin: un'onda di cui è evidenziata la valle più alta" width="100%">
+</p>
 
-<!--
-**oglamM/oglamM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ciao, sono oglamM
 
-Here are some ideas to get you started:
+> **Maximin**: tra tutti i casi peggiori, scegli il migliore.
+> Il punto acceso nell'onda è proprio quello: la valle più alta.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Di cosa mi occupo
+
+- [UNA RIGA SU DI TE: cosa fai, cosa ti interessa]
+- [LINGUAGGI O STRUMENTI CHE USI]
+
+## Progetti
+
+- [NOME PROGETTO](https://github.com/oglamM/NOME-REPO): [una riga di descrizione]
+
+## Contatti
+
+- [EMAIL, SITO O ALTRO PROFILO]
