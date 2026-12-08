@@ -9,13 +9,15 @@
 
 ## Di cosa mi occupo
 
-- [UNA RIGA SU DI TE: cosa fai, cosa ti interessa]
-- [LINGUAGGI O STRUMENTI CHE USI]
+- Cerco idee di programmazione buone e abbandonate oppure sottostimate, per
+  rivalutarle nel modo più ampio possibile. 
+- Python, VBA, AutoHotkey, Powershell, Visual C++, Swi-Prolog, Steel Bank Common Lisp,
+  x64/x32, 6502 Assembler
 
 ## Progetti
 
-- [NOME PROGETTO](https://github.com/oglamM/NOME-REPO): [una riga di descrizione]
+- Ne pubblicherò alcuni dopo averli rivisti con attenzione.
 
 ## Contatti
 
-- [EMAIL, SITO O ALTRO PROFILO]
+- Non gestisco contatti al momento
